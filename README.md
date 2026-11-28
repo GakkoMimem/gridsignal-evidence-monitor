@@ -8,13 +8,13 @@ An interactive evidence monitor for the Norwegian power market.
 
 *Follow real regulatory decisions, reconcile company disclosures and inspect the evidence behind every number.*
 
-[**Application source**](gridsignal-evidence-monitor/docs/index.html) · [Standalone HTML](gridsignal-evidence-monitor/GridSignal.html) · [Public source register](gridsignal-evidence-monitor/DATA_SOURCES.md)
+[**Launch GridSignal**](https://gakkomimem.github.io/gridsignal-evidence-monitor/) · [Application source](docs/index.html) · [Standalone HTML](GridSignal.html) · [Public source register](DATA_SOURCES.md)
 
 **3 real business cases · 7 public sources · 21 engine regression tests**
 
 </div>
 
-![GridSignal — interactive evidence workspace](gridsignal-evidence-monitor/assets/preview.png)
+![GridSignal — interactive evidence workspace](assets/preview.png)
 
 ## Overview
 
@@ -53,7 +53,7 @@ GridSignal preserves historical versions, distinguishes capacity from energy and
 - **NTE production:** 5,723 GWh reported for 2025 versus an approximate 4.8 TWh normal-year benchmark, kept as distinct observations.
 - **Alcoa Mosjøen:** Approximately 525 GWh annual contractual volume, distinguished from physical delivery and actual revenue.
 
-See the [source register](gridsignal-evidence-monitor/DATA_SOURCES.md) for exact publications, dates, transformations and assumptions.
+See the [source register](DATA_SOURCES.md) for exact publications, dates, transformations and assumptions.
 
 ## Architecture
 
@@ -70,20 +70,20 @@ All core analysis runs locally in JavaScript in the visitor's browser. No backen
 
 | Component | Responsibility |
 | --- | --- |
-| [data.js](gridsignal-evidence-monitor/docs/data.js) | Public-source snapshot and curated semantic fields |
-| [engine.js](gridsignal-evidence-monitor/docs/engine.js) | Extraction, normalization, reconciliation and validation |
-| [app.js](gridsignal-evidence-monitor/docs/app.js) | Interactive workflow, inspection, review and export |
-| [index.html](gridsignal-evidence-monitor/docs/index.html) / [style.css](gridsignal-evidence-monitor/docs/style.css) | Responsive Norwegian-language interface |
-| [tests](gridsignal-evidence-monitor/tests) | Engine regression tests and browser checks |
-| [tools](gridsignal-evidence-monitor/tools) | Standalone HTML bundling |
+| [data.js](docs/data.js) | Public-source snapshot and curated semantic fields |
+| [engine.js](docs/engine.js) | Extraction, normalization, reconciliation and validation |
+| [app.js](docs/app.js) | Interactive workflow, inspection, review and export |
+| [index.html](docs/index.html) / [style.css](docs/style.css) | Responsive Norwegian-language interface |
+| [tests](tests) | Engine regression tests and browser checks |
+| [tools](tools) | Standalone HTML bundling |
 
 ## Run locally
 
-Download the [standalone HTML](gridsignal-evidence-monitor/GridSignal.html) and open it in a browser, or clone the repository:
+Download the [standalone HTML](GridSignal.html) and open it in a browser, or clone the repository:
 
 ```bash
 git clone https://github.com/GakkoMimem/gridsignal-evidence-monitor.git
-cd gridsignal-evidence-monitor/gridsignal-evidence-monitor
+cd gridsignal-evidence-monitor
 python3 -m http.server 8000 --directory docs
 ```
 
